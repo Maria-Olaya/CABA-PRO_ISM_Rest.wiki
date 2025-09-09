@@ -122,7 +122,7 @@ El administrador solo pulsa **“Pagar”** en CABA Pro para cambiar el estado, 
 
 # Enlace a diagramas C4
 
-(https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing)](https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing)
+(https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing)
 
 ---
 
