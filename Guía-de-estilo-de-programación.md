@@ -123,11 +123,10 @@ calcularPagoFinal();
 
 ## 5. Vistas Thymeleaf (`.html`)
 
-* Usar fragments para header y footer, y no repetir el mismo HTML en varias páginas.
+* Usar fragments para header y footer unificando el estilo de las vistas
 
 ---
 
 ## 6. Seguridad y configuración
 
-* Usar **inyección de dependencias por constructor**, no crear objetos manualmente con `new`.
 * No guardar contraseñas o secretos en el repositorio, usar **variables de entorno**.
