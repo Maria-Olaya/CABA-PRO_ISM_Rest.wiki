@@ -1,4 +1,4 @@
-# * Logo
+# Logo
 <img width="472" height="718" alt="image" src="https://github.com/user-attachments/assets/e1e878a7-caa0-4cf6-a559-e1eed3a4dd84" />
 
 
@@ -96,7 +96,7 @@
 https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing
 
 
-# * Funcionalidades adicionales implementadas
+# Funcionalidades adicionales implementadas
 
 ## Notificación por correo al árbitro
 Cada vez que se le asigna un partido a un árbitro, el sistema envía automáticamente una **notificación a su correo electrónico registrado**.
