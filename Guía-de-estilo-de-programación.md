@@ -52,13 +52,9 @@ otroProceso();
 ## 4. Comentarios
 
 * Escribir algunos comentarios **útiles** que den a entender qué realiza.
-if (activo) {
-    procesarUsuario();
-} else {
-    otroProceso();
-}
 
-
+Ejemplo:
+// Calcula el pago final con impuestos
+calcularPagoFinal();
 
 ---
-
