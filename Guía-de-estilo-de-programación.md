@@ -86,36 +86,23 @@ calcularPagoFinal();
 ---
 
 # 📗 Reglas de Programación — CABA Pro
+---
 
-Estas son las **reglas de programación** que seguimos en el proyecto **CABA Pro**.
-Son simples, claras y aseguran que el sistema se mantenga ordenado, seguro y fácil de mantener.
+## 1. Controladores (`@Controller`)
+
+* Los controladores en la mayoría de lo posible intentan **no tener lógica de negocio**.
+* Reciben peticiones  y llaman a un servicio.
 
 ---
 
-## 🎯 1. Controladores (`@Controller`)
-
-* Los controladores **no tienen lógica de negocio**.
-* Solo reciben peticiones, validan con `@Valid` y llaman a un servicio.
-* Cada ruta debe tener su controlador.
-* Formularios Thymeleaf deben incluir el **token CSRF** para seguridad.
-
-📌 Ejemplo:
-`PartidoController` no calcula pagos; solo llama a `PartidoService`.
-
----
-
-## ⚙️ 2. Servicios (`@Service`)
+## 2. Servicios (`@Service`)
 
 * Contienen la **lógica de negocio** (cálculos, validaciones, reglas).
 * Usar `@Transactional` en métodos que guarden o modifiquen datos.
-* Reglas importantes en CABA Pro:
-
-  * Solo generar tarifas y liquidaciones si el partido está en estado **FINALIZADO**.
-  * No permitir liquidaciones **duplicadas** para el mismo partido y árbitro.
 
 ---
 
-## 🗄️ 3. Repositorios (`@Repository` / `JpaRepository`)
+## 3. Repositorios (`@Repository` / `JpaRepository`)
 
 * Solo se encargan del **acceso a datos** (consultas, guardar).
 * No deben tener lógica de negocio.
@@ -124,41 +111,23 @@ Son simples, claras y aseguran que el sistema se mantenga ordenado, seguro y fá
   ```java
   List<Arbitro> findByEscalafon(Escalafon escalafon);
   ```
-* Evitar `EAGER` innecesario para no tener problemas de rendimiento (**N+1**).
-
 ---
 
 ## 🧩 4. Entidades JPA (`@Entity`)
 
 * Representan las tablas de la base de datos.
-* Definir relaciones con anotaciones (`@OneToMany`, `@ManyToOne`).
-* Incluir validaciones básicas (`@NotNull`, `@Size`, `@Email`).
+* Definir relaciones con anotaciones (`@OneToMany`, `@ManyToOne`) según sea el caso.
 * No deben contener lógica de negocio.
 
 ---
 
-## 💻 5. Vistas Thymeleaf (`.html`)
+## 5. Vistas Thymeleaf (`.html`)
 
-* Solo muestran datos preparados; no deben tener lógica de negocio.
-* Usar **fragments** para header, menú y footer.
-* Nombres simples en *kebab-case*:
-
-  ```
-  crear-partido.html, listar-arbitros.html
-  ```
+* Usar fragments para header y footer, y no repetir el mismo HTML en varias páginas.
 
 ---
 
-## 🔒 6. Seguridad y configuración
+## 6. Seguridad y configuración
 
 * Usar **inyección de dependencias por constructor**, no crear objetos manualmente con `new`.
 * No guardar contraseñas o secretos en el repositorio, usar **variables de entorno**.
-* Manejar errores con `@ControllerAdvice` para mostrar mensajes claros al usuario.
-
----
-
-👉 Con esta guía, el proyecto **CABA Pro** mantiene un estilo uniforme y una estructura de programación limpia, siguiendo las buenas prácticas de **Java + Spring Boot + Thymeleaf**.
-
----
-
-¿Quieres que te lo convierta directamente en un documento **Markdown (`STYLEGUIDE.md`)** listo para agregar al repo, con esta misma estética?
