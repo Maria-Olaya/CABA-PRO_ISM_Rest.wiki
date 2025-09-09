@@ -89,3 +89,8 @@
 - **Reducción de errores** → reglas de validación aplicadas tanto en interfaz como en back-end.  
 - **Transparencia** → los árbitros ven el estado de sus asignaciones y pagos.  
 - **Comunicación centralizada** → notificaciones automáticas por correo en lugar de canales dispersos.  
+
+
+# Enlace diagramas C4
+
+https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing
