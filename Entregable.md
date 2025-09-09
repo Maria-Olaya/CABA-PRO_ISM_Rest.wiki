@@ -1,16 +1,12 @@
-¡Perfecto! Te lo organicé con una **estructura más estética de títulos, subtítulos y separadores** para que al pegarlo en tu **Wiki de GitHub** se vea mucho más limpio y profesional.
-
-Aquí va la versión ajustada:
-
 ---
 
-# 📌 Logo
+# Logo
 
 <img width="472" height="718" alt="image" src="https://github.com/user-attachments/assets/e1e878a7-caa0-4cf6-a559-e1eed3a4dd84" />  
 
 ---
 
-# 📖 Modelo verbal definitivo – CABA Pro
+# Modelo verbal definitivo – CABA Pro
 
 ---
 
@@ -28,7 +24,7 @@ Aquí va la versión ajustada:
 
 ## 2. Actores principales
 
-### 👨‍💻 Administrador
+### Administrador
 
 * Crea, edita y elimina perfiles de árbitros.
 * Define torneos (con fecha inicio/fin, estado automático).
@@ -36,7 +32,7 @@ Aquí va la versión ajustada:
 * Asigna árbitros a partidos, con validaciones automáticas.
 * Define tarifas y genera liquidaciones.
 
-### 🏀 Árbitro
+### Árbitro
 
 * Solo inicia sesión (no se registra por sí mismo).
 * Modifica URL de perfil y disponibilidades.
@@ -73,8 +69,8 @@ El administrador asigna árbitros a partidos con las siguientes reglas:
 * Árbitros cuya especialidad ya está cubierta → **deshabilitados**.
 * Árbitros ya asignados al mismo partido → **deshabilitados**.
 
-✅ Solo quedan seleccionables los árbitros realmente disponibles.
-📩 Tras la asignación, el árbitro recibe una notificación de la asignación.
+Solo quedan seleccionables los árbitros realmente disponibles.
+Tras la asignación, el árbitro recibe una notificación por el correo de la asignación.
 
 ---
 
@@ -97,13 +93,13 @@ El administrador asigna árbitros a partidos con las siguientes reglas:
 2. No se permiten liquidaciones duplicadas (si ya se facturó, no se repite).
 3. Una vez marcado como **Pagado**, el árbitro ve el estado actualizado en su perfil.
 
-### 💰 Tarifas por categoría de torneo:
+### Tarifas por categoría de torneo:
 
 * Universitario → **4.500.000**
 * Amateur → **3.000.000**
 * Profesional → **6.000.000**
 
-### 📊 Escalafones (porcentaje sobre la categoría):
+### Escalafones (porcentaje sobre la categoría):
 
 * Internacional FIBA → +30%
 * Profesional Nacional → +25%
@@ -111,47 +107,43 @@ El administrador asigna árbitros a partidos con las siguientes reglas:
 * Regional → +15%
 * En formación → +10%
 
-⚠️ El proceso de pago real se hace por fuera del sistema.
+El proceso de pago real se hace por fuera del sistema.
 El administrador solo pulsa **“Pagar”** en CABA Pro para cambiar el estado, y el árbitro lo visualiza en su perfil.
 
 ---
 
 ## 8. Beneficios del sistema
 
-* ✅ **Reducción de errores** → validaciones aplicadas en interfaz y back-end.
-* 👀 **Transparencia** → los árbitros ven el estado de sus asignaciones y pagos.
-* 📧 **Comunicación centralizada** → notificaciones automáticas por correo.
+* **Reducción de errores** → validaciones aplicadas en interfaz y back-end.
+* **Transparencia** → los árbitros ven el estado de sus asignaciones y pagos.
+* **Comunicación centralizada** → notificaciones automáticas por correo.
 
 ---
 
-# 📎 Enlace a diagramas C4
+# Enlace a diagramas C4
 
-[[🔗 Ver diagramas C4 en Google Drive](https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing)](https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing)
+[[Ver diagramas C4 en Google Drive](https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing)](https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing)
 
 ---
 
-# ⚙️ Funcionalidades adicionales implementadas
+# Funcionalidades adicionales implementadas
 
-### ✉️ Notificación por correo al árbitro
+### Notificación por correo al árbitro
 
 Cada vez que se le asigna un partido a un árbitro, el sistema envía automáticamente una **notificación a su correo electrónico registrado**.
 
-### 📅 Gestión de disponibilidad de árbitros
+### Gestión de disponibilidad de árbitros
 
 Los árbitros pueden **editar sus fechas disponibles** desde su perfil, con **bloqueo automático** de aquellas fechas en las que ya tienen asignaciones aceptadas.
 
-### 📑 Generación de PDF de liquidación
+### Generación de PDF de liquidación
 
 El sistema genera automáticamente un **archivo PDF** con el detalle de la liquidación correspondiente a cada árbitro, listo para **descarga**.
 
-### 🔄 Actualización automática del estado de los partidos
+### Actualización automática del estado de los partidos
 
 El estado de cada partido cambia en el flujo natural del evento:
 **Programado → En curso → Finalizado**, sin intervención manual.
 
 ---
-
-👉 Ahora todo está jerarquizado con **títulos, subtítulos, iconos y listas claras**.
-
-¿Quieres que lo adapte en una **versión resumida estilo “README”** (más corta y ejecutiva) para la portada del repo, o prefieres dejarlo solo para la Wiki completo así?
 
