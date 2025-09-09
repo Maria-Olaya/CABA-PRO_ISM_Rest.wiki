@@ -1,4 +1,4 @@
-# Logo
+# * Logo
 <img width="472" height="718" alt="image" src="https://github.com/user-attachments/assets/e1e878a7-caa0-4cf6-a559-e1eed3a4dd84" />
 
 
@@ -91,6 +91,24 @@
 - **Comunicación centralizada** → notificaciones automáticas por correo en lugar de canales dispersos.  
 
 
-# Enlace diagramas C4
+# * Enlace diagramas C4
 
 https://drive.google.com/file/d/1H21PVPcVJkplhdn5hD0vA_z-s_Bn9CFa/view?usp=sharing
+
+
+# * Funcionalidades adicionales implementadas
+
+## Notificación por correo al árbitro
+Cada vez que se le asigna un partido a un árbitro, el sistema envía automáticamente una **notificación a su correo electrónico registrado**.
+
+## Gestión de disponibilidad de árbitros
+Los árbitros pueden **editar sus fechas disponibles** desde su perfil, con **bloqueo automático** de aquellas fechas en las que ya tienen asignaciones aceptadas.
+
+## Generación de PDF de liquidación
+El sistema genera de manera automática un **archivo PDF** con el detalle de la liquidación correspondiente a cada árbitro, listo para **descarga**.
+
+## Actualización automática del estado de los partidos
+El estado de cada partido cambia en el flujo natural del evento:  
+**Programado → En curso → Finalizado**, sin intervención manual.
+
+
