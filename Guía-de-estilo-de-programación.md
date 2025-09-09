@@ -113,7 +113,7 @@ calcularPagoFinal();
   ```
 ---
 
-## 🧩 4. Entidades JPA (`@Entity`)
+## 4. Entidades JPA (`@Entity`)
 
 * Representan las tablas de la base de datos.
 * Definir relaciones con anotaciones (`@OneToMany`, `@ManyToOne`) según sea el caso.
