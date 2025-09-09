@@ -4,46 +4,43 @@
 
 # 🏀 Proyecto **CABA Pro**
 
-## ✨ 1. Nombres claros y consistentes
+## 1. Nombres claros y consistentes
 
 * **Paquetes** → siempre en minúsculas.
-  📌 Ejemplo:
+  Ejemplo:
 
   ```java
   com.proyecto.cabapro.service
   ```
 
 * **Clases y Enums** → usar *PascalCase* (cada palabra inicia en mayúscula).
-  📌 Ejemplo:
+  Ejemplo:
 
   ```java
   PartidoService, Escalafon
   ```
 
 * **Métodos y variables** → usar *camelCase* (primera palabra minúscula y las siguientes en mayúscula).
-  📌 Ejemplo:
+  Ejemplo:
 
   ```java
   calcularPagoFinal()
   ```
 
 * **Plantillas Thymeleaf** → usar *kebab-case* (minúsculas con guiones).
-  📌 Ejemplo:
+  Ejemplo:
 
   ```
   listar-arbitros.html
   ```
-
-👉 Esto facilita la lectura y todos sabemos dónde encontrar cada cosa.
-
 ---
 
-## 📄 2. Una clase pública por archivo
+## 2. Una clase pública por archivo
 
 * Cada archivo `.java` debe contener **una sola clase pública**.
 * El nombre del archivo debe coincidir exactamente con el de la clase.
 
-📌 Ejemplo:
+Ejemplo:
 
 ```java
 // Archivo: Usuario.java
@@ -54,7 +51,7 @@ public class Usuario {
 
 ---
 
-## 🎨 3. Formato del código
+## 3. Formato del código
 
 * **Llaves en la misma línea** que la instrucción:
 
@@ -67,7 +64,7 @@ public class Usuario {
   ```
 
 * **Espacios para legibilidad** → usar espacios alrededor de operadores y después de comas.
-  📌 Ejemplo:
+  Ejemplo:
 
   ```java
   int total = precio + impuesto;
@@ -75,11 +72,11 @@ public class Usuario {
 
 ---
 
-## 📝 4. Comentarios
+## 4. Comentarios
 
 * Escribir comentarios **útiles** que expliquen la intención.
 
-📌 Ejemplo:
+Ejemplo:
 
 ```java
 // Calcula el pago final con impuestos
