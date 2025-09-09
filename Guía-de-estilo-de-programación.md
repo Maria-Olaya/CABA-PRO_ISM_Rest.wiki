@@ -1,5 +1,3 @@
-¡Excelente! Te ayudo a darle mejor estética para que quede como un documento claro, bien organizado y agradable a la vista. Te lo dejo con títulos, bullets consistentes, ejemplos bien presentados y algunos íconos para resaltar.
-
 ---
 
 # 🏀 Proyecto **CABA Pro**
