@@ -20,7 +20,7 @@
   PartidoService, Escalafon
   ```
 
-* **Métodos y variables** → usar *camelCase* (primera palabra minúscula y las siguientes en mayúscula).
+* **Métodos** → usar *camelCase* (primera palabra minúscula y las siguientes en mayúscula).
   Ejemplo:
 
   ```java
